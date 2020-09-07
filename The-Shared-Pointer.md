@@ -1,0 +1,1 @@
+In this page you'll be able to read about the shared pointer
