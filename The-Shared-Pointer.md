@@ -40,3 +40,9 @@ public:
 ![Use of explicit specifier from answer in thread(visited 07-09-2020): "https://stackoverflow.com/questions/121162/what-does-the-explicit-keyword-mean"](https://i.imgur.com/MVuJBv7.png)
 
 Use of explicit specifier from answer in thread(visited 07-09-2020): "https://stackoverflow.com/questions/121162/what-does-the-explicit-keyword-mean"
+
+## Exercise 2.2 Overloading
+### Exercise 2.2.1 Which overloads do we use?
+Which overloads have been implemented and why? Are there any other overloads that might
+be useful?
+
