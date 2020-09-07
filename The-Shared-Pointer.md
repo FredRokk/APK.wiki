@@ -1,1 +1,38 @@
 In this page you'll be able to read about the shared pointer
+# Exercise 1:  Making a basic shared pointer
+In your endevour to create this entity ensure that it at least has the following properties.
+* It implements the counted pointer idiom
+* Copy construction and assignment is implemented and works as one would expect.
+* Need to be able to use it as a pointer like entity - E.g. the smart pointer idiom
+* Use _delegating constructors_ and others where appropriate.
+
+The way we solved this exercise is by writing this code in APK/SharedPtr/include/SharedPtr.hpp
+
+```c++
+template <typename T> class SharedPtr
+{
+public:
+  SharedPtr(T *t);
+  SharedPtr(const SharedPtr &);
+  ~SharedPtr();
+  SharedPtr &operator=(const SharedPtr &);
+  T &        operator*() const;
+  T *        operator->() const;
+  size_t     count() const;
+};
+```
+
+# Exercise 2: Conversions
+## Exercise 2.1 The ’explicit’ constructor
+Inspect your `SharedPtr<>` template class and discuss which of the constructors, if any, should be _explicit_ and why/why not. A code snippet for or against should be included in your answer
+
+In SharedPtr, 2 constructors are available, so the explicit specifier should be used on the contructor with const SharedPtr&. If Explicit wasn't used the compiler wouldn't be able to determin what contructor to use, and could lead to unspecified behaviour
+
+```c++
+template <typename T> class SharedPtr
+{
+public:
+  SharedPtr(T *t);
+  explicit SharedPtr(const SharedPtr &);
+};
+```
