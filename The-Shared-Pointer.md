@@ -47,3 +47,16 @@ Which overloads have been implemented and why? Are there any other overloads tha
 be useful?
 
 This group has determined that, the overloads thats allready in use the SharedPtr class. We have determined the * and -> operator, are the ptr operators.
+
+### Exercise 2.2.2 “Implicit” conversion to bool
+If one wants to be able to check whether the shared pointer contains a usable pointer the
+following code must work:
+
+![Picture of Listing 2.1 Conversion to bool](https://i.imgur.com/KrioWbN.png)
+
+But on the other hand these statements below should not work!
+
+![Picture of Listing 2.2 Conversion to bool](https://i.imgur.com/9DcL2hv.png)
+
+Determine exactly what is important to utilise from the language in order to achieve what we
+want but at the same time inhibit misuse.
