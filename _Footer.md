@@ -1,1 +1,1 @@
-![Ingeniørhøjskolen Logo](https://www.jobfinder.dk/sites/jobfinder/files/styles/header_logo/public/ingenioerhoejskolen-i-aarhus.jpg?itok=HJJJBR_3)
+Made by: [Frederik Both Rokkjær](https://github.com/FredRokk), [Frederik Kronvang Gade](https://github.com/frederikkronvang) and [Christian Olsen](https://github.com/Neebali)
