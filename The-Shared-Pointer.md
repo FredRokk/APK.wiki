@@ -1,4 +1,4 @@
-In this page you'll be able to read about the shared pointer
+In this page you'll be able to read about the shared pointer exercise
 # Exercise 1:  Making a basic shared pointer
 In your endevour to create this entity ensure that it at least has the following properties.
 * It implements the counted pointer idiom
