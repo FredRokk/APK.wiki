@@ -63,3 +63,5 @@ But on the other hand these statements below should not work!
 
 Determine exactly what is important to utilise from the language in order to achieve what we
 want but at the same time inhibit misuse.
+
+To remove the option of misuse you have to make the comparison operator explicit, so that it cannot be used as an int.
