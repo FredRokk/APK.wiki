@@ -2,7 +2,7 @@
 In the following pages you'll be able to read about the exercises, that have been given in APK at Aarhus University
 ## Members
 * [Frederik Both Rokkjær](https://github.com/FredRokk) (201710697@post.au.dk)
-* Christian Olsen (201711525@post.au.dk)
+* [Christian Olsen](https://github.com/Neebali) (201711525@post.au.dk)
 * Frederik Kronvang Gade (au590543@post.au.dk)
 
 [Exercise 1: The Shared Pointer](https://github.com/FredRokk/APK/wiki/The-Shared-Pointer)
