@@ -46,7 +46,10 @@ Use of explicit specifier from answer in thread(visited 07-09-2020): "https://st
 Which overloads have been implemented and why? Are there any other overloads that might
 be useful?
 
-This group has determined that, the overloads thats allready in use the SharedPtr class. We have determined the * and -> operator, are the ptr operators.
+The comparison operator (==) is also a necessity, since it can be used in the conversion to bool. The code for that looks like this
+```c++
+bool       operator==(const T &) const;
+```
 
 ### Exercise 2.2.2 “Implicit” conversion to bool
 If one wants to be able to check whether the shared pointer contains a usable pointer the
