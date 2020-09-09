@@ -46,3 +46,4 @@ Use of explicit specifier from answer in thread(visited 07-09-2020): "https://st
 Which overloads have been implemented and why? Are there any other overloads that might
 be useful?
 
+This group has determined that, the overloads thats allready in use the SharedPtr class. We have determined the * and -> operator, are the ptr operators.
