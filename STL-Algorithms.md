@@ -73,4 +73,4 @@ void addItem(ProductList &pl)
 }
 ```
 
-![Output from code pt. 3](blob:https://imgur.com/41fdb703-bca8-45b8-9f7a-4806d7145262)
+![Output from code pt. 3](https://i.imgur.com/njGroj7.png)
