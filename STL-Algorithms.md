@@ -5,7 +5,21 @@ Use the newly learned `std::istream_iterator` to read the file. (Hint: Use `std:
 
 Remember to test and verify
 ***
+To make the read code more compact, we need to define 2 new `istream_iterators`, one for the file itself, and one for end of stream or eos.
+After that, `std::copy()` can be used to push the database contents into the ProductList vector
 
+```c++
+
+void productDBRead(ProductList &pl, const std::string &fileName)
+{
+  pl.clear();
+  std::ifstream pFile(fileName.c_str());
+  std::istream_iterator<Product> fileItr(pFile);
+  std::istream_iterator<Product> eos;
+  std::copy(fileItr, eos, std::back_inserter(pl));
+}
+```
+After compilation, we can se that...
 ## Exercise 1.2 Updating printout
 The same old style is used for writing to `std::cout` in function `printAll()` - update the function
 such that it uses `std::ostream_iterator`.
