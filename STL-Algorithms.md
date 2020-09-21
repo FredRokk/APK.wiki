@@ -19,13 +19,32 @@ void productDBRead(ProductList &pl, const std::string &fileName)
   std::copy(fileItr, eos, std::back_inserter(pl));
 }
 ```
-After compilation, we can se that the program does as we expect(Note: product.db needs to have the file path for it to work)
+After compilation, we can se that the program does as we expect(**Note**: _product.db needs to have the file path for it to work_)
 ![Output from code pt. 1](https://i.imgur.com/4rxdC6I.png)
 ## Exercise 1.2 Updating printout
 The same old style is used for writing to `std::cout` in function `printAll()` - update the function
 such that it uses `std::ostream_iterator`.
 ***
+Now to use the `ostream_iterator` we have to once again use `std::copy()` to print to terminal
+```c++
+void printAll(const ProductList &pl)
+{
+  std::cout << "##################################################"
+            << std::endl;
+  std::cout << "Printing out all products..." << std::endl;
+  std::cout << "----------------------------" << std::endl;
 
+  std::ostream_iterator<Product> plItr (std::cout, "\n");
+  std::copy(pl.begin(), pl.end(), plItr);
+
+  std::cout << "##################################################"
+            << std::endl;
+}
+```
+
+The output looks like this:
+
+![Output from code pt. 2](https://i.imgur.com/dwQmJtO.png)
 ## Exercise 1.3 Adding an item
 Currently we can only read from the file and print out the contents. Next thing to do would
 naturally be to add an item.
