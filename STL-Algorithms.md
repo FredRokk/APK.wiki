@@ -50,3 +50,27 @@ Currently we can only read from the file and print out the contents. Next thing 
 naturally be to add an item.
 Add the missing code in `addItem()`
 ***
+In our `addItem()` fuction, we ask for the name, price and quantity. That information we use to make a `Product` object, after that its simply pushed onto the `ProductList` Vector
+
+```c++
+void addItem(ProductList &pl) 
+{
+  std::string productName;
+  float price;
+  unsigned int sold;
+
+  std::cout << "Please enter name for new Item: ";
+  std::cin >> productName;
+
+  std::cout << std::endl << "Please enter price for: " << productName << " ";
+  std::cin >> price;
+
+  std::cout << std::endl << "Please enter quantity sold: ";
+  std::cin >> sold;
+
+  Product P(productName, price, sold);
+  pl.push_back(P);
+}
+```
+
+![Output from code pt. 3](blob:https://imgur.com/41fdb703-bca8-45b8-9f7a-4806d7145262)
