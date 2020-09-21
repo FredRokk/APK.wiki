@@ -19,7 +19,7 @@ void productDBRead(ProductList &pl, const std::string &fileName)
   std::copy(fileItr, eos, std::back_inserter(pl));
 }
 ```
-After compilation, we can se that the program does as we expect(**Note**: _product.db needs to have the file path for it to work_)
+After compilation, we can se that the program does as we expect(**Note:** _product.db needs to have the file path for it to work_)
 ![Output from code pt. 1](https://i.imgur.com/4rxdC6I.png)
 ## Exercise 1.2 Updating printout
 The same old style is used for writing to `std::cout` in function `printAll()` - update the function
