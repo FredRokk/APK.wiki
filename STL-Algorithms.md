@@ -74,3 +74,8 @@ void addItem(ProductList &pl)
 ```
 
 ![Output from code pt. 3](https://i.imgur.com/njGroj7.png)
+
+## Exercise 1.4: Writing product list to file
+Having performed changes to the product list, we need to be able to save it for future use.
+Use `std::ostream_iterator` in `productDBWrite()` to perform the deed.
+***
