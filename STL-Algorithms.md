@@ -161,4 +161,5 @@ FredRokk 69 55
 test 19 10
 ```
 ![Output from code pt. 6](https://i.imgur.com/4c1uqET.png)
+
 As you can see, the price has been lowered by 10%
