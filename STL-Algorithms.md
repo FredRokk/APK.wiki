@@ -146,10 +146,8 @@ We use a `std::for_each()` to discount every item by 10%, then the lambda, takes
  */
 void addDiscountUsingForEach(ProductList &pl)
 {
-  std::for_each(pl.begin(), pl.end(), [](Product &p) {
-    float price = p.price();
-    p.setPrice(price * 0.9);
-  });
+  std::for_each(pl.begin(), pl.end(),
+                [](Product &p) { p.setPrice(p.price() * 0.9); });
 }
 ```
 the prices of the products on the database is:
