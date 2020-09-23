@@ -79,15 +79,15 @@ void addItem(ProductList &pl)
 Having performed changes to the product list, we need to be able to save it for future use.
 Use `std::ostream_iterator` in `productDBWrite()` to perform the deed.
 ***
-Before we can begin writing into the database `product.db`, we have to first read the current contents into a temporary product vector. Thereafter we can append the `ProductList` onto the temp vector. After that the Database can be written into.
+For adding items just simply make an `ofstream` and use `std::copy()` to write into the database
 ```c++
+/**
+   Write data to db file
+*/
 void productDBWrite(const ProductList &pl, const std::string &fileName)
 {
-  std::vector<Product> tempVec;
-  productDBRead(tempVec, fileName);
-  tempVec.insert(tempVec.end(), pl.begin(), pl.end());
   std::ofstream pFile(fileName.c_str());
-  std::copy(tempVec.begin(), tempVec.end(), std::ostream_iterator<Product>(pFile, "\n"));
+  std::copy(pl.begin(), pl.end(), std::ostream_iterator<Product>(pFile, "\n"));
 }
 ```
 ![Output from code pt. 4](https://i.imgur.com/r4HfEPR.png)
