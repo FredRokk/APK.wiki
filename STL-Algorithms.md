@@ -93,3 +93,36 @@ void productDBWrite(const ProductList &pl, const std::string &fileName)
 ![Output from code pt. 4](https://i.imgur.com/r4HfEPR.png)
 
 Pictured above we can see that the database has been updated with the product FredRokk
+
+# Exercise 2 Algorithmic manipulations
+## Exercise 2.1: To few items sold...
+Inspecting the product list it becomes evident that not all products are equally highly valued.
+In this trial of times we wish only to have products in stock that actually sell well.
+Complete the function `printPoorlySellingProducts()` with a printout that only contains those
+products that have sold fewer than 10 in all.
+Use `std::remove_copy_if()` for copying those that are desired and `std::ostream_iterator` for
+writing to `std::cout`.
+***
+To get the poorly selling items, we simply have to use `std::remove_copy_if()` to remove the items that ARE selling. As the last argument of `std::remove_copy_if()` we need to make a lambda function, a function that is only defined in this functioncall. Lambdas don't need to be declared before use, its therefore its good to use in this context.
+
+```c++
+/**
+ * Print poorly selling products
+ */
+void printPoorlySellingProducts(const ProductList &pl)
+{
+  std::cout << "##################################################"
+            << std::endl;
+  std::cout << "Printing out bad selling products..." << std::endl;
+  std::cout << "----------------------------" << std::endl;
+
+  std::remove_copy_if(pl.begin(), pl.end(), std::ostream_iterator<Product>(std::cout, "\n"), [](Product p) { return p.sold() >= 9; });
+
+  std::cout << "##################################################"
+            << std::endl;
+}
+```
+
+![Output from code pt. 5](https://i.imgur.com/9y2AZUl.png)
+
+As we can see the function does what it is meant to.
