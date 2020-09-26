@@ -195,3 +195,27 @@ void addDiscountUsingTransform(ProductList &pl)
 ```
 
 Just like last time this implementation works
+## Exercise 2.3: Calculating the total amount of products sold
+An interesting metric could be the total amount of products sold. To calculate this we will be using the version of `std::accumulate()` that takes a binary operation as it’s last parameter.
+How should the lambda be formed in order for this to work?
+***
+`std::accumulate()` need the parameters first and last iterater, an initial number to start counting on, and a lambda function to know what to do with the Product objects. The lambda takes two arguments, the first will be an int refrence that carries the current sum, and the Product object reference.
+
+```c++
+/**
+ * Calculate the total amount of sold products
+ */
+void calcTotalSoldProducts(ProductList &pl)
+{
+  std::cout << "##################################################"
+            << std::endl;
+  std::cout << "Total amount of products sold: "
+            << std::accumulate(
+                   pl.begin(), pl.end(), 0,
+                   [](int &last, Product &p) { return last + p.sold(); })
+            << std::endl;
+  std::cout << "----------------------------" << std::endl;
+}
+```
+The current sum of sold products in the database is 105, and the output after a test is:
+![Output from code pt. 7](https://i.imgur.com/4uPFn8j.png)
