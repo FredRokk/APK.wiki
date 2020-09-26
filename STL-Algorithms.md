@@ -161,3 +161,37 @@ test 19 10
 ![Output from code pt. 6](https://i.imgur.com/4c1uqET.png)
 
 As you can see, the price has been lowered by 10%
+### Exercise 2.2.2: Transforming each element using `std::transform()`
+Having tried using `std::for_each()` lets try using `std::transform()`. The idea in this exercise
+is to pass the (1) product list, (2) a discount calculating lambda and (3) `std::ostream_iterator` for printing out directly.
+The discount, itself, must supplied by the user via `std::cin`. This implies that the lambda we
+are to use is a bit different this time. It should be lambda returning a lambda. The first taking
+the discount supplied by the user.
+Furthermore use `std::clamp` to ensure that the given percentage is between 10 and 90.
+Implement your solution in `addDiscountUsingTransform()`
+***
+In this exercise we wont be using the lambda that returns a lambda, since the implementation is hard to do, and not a lot of information can be found on the web. 
+`std::transform()` is defriend from `std::for_each()` since the lambda function needs to return the Product object. 
+
+```c++
+/**
+ * Set a discount on all products - Using transform()
+ */
+void addDiscountUsingTransform(ProductList &pl)
+{
+  std::vector<Product> tempVec(pl.size());
+  std::copy(pl.begin(), pl.end(), std::back_inserter(tempVec));
+  std::transform(pl.begin(), pl.end(), tempVec.begin(), [](Product &p) {
+    int discount;
+    std::cout << "Pleace inter discount percentage: ";
+    std::cin >> discount;
+    discount         = clamp(discount, 10, 90);
+    float multiplier = (100 - (float)discount) / 100;
+    float price_f    = (p.price() * multiplier);
+    p.setPrice(price_f);
+    return p;
+  });
+}
+```
+
+Just like last time this implementation works
