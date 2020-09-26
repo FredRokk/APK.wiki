@@ -219,3 +219,9 @@ void calcTotalSoldProducts(ProductList &pl)
 ```
 The current sum of sold products in the database is 105, and the output after a test is:
 ![Output from code pt. 7](https://i.imgur.com/4uPFn8j.png)
+
+## Exercise 2.4: Reflection
+Discuss the pros and cons of using algorithms. E.g. In your opinion does the use improve clarity or does it add to the clutter?
+Include code snippets to substantiate your stance.
+***
+The `std::` iterator functions are a really powerful tool to weald, since it automates some basic operations, that probably are useful for some applications. Also it is clear to see by these operations what is happening instead of forloops that perform the same work. Lastly, it is nice to have less code overall, to not clutter the code. 
