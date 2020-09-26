@@ -225,3 +225,7 @@ Discuss the pros and cons of using algorithms. E.g. In your opinion does the use
 Include code snippets to substantiate your stance.
 ***
 The `std::` iterator functions are a really powerful tool to weald, since it automates some basic operations, that probably are useful for some applications. Also it is clear to see by these operations what is happening instead of forloops that perform the same work. Lastly, it is nice to have less code overall, to not clutter the code. 
+# Exercise 3: Creating my own Iterator
+_**DOESN'T APPLY SINCE WE DIDN'T DO THE TEMPLATE LAB CHALLANGE!**_
+# Exercise 4: Creating my own iterator adapter (OPTIONAL)
+_**NOT DONE SINCE IT'S OPTIONAL**_
