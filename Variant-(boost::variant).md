@@ -61,3 +61,12 @@ Output:
 Hello, World!
 3.1415
 ```
+# Exercise 2: Using visitation
+As seen in the previous exercise we need to determine which type a given boost::variant actually
+contains before performing some desired deed, which obviously is not surprising. However it means that I/we as developers would have to write the same test code every time. Fortunately boost::variant supports visitation that alleviates us from performing this task.
+Stuff to do:
+* Explain _visitation_
+* Write a _functor_ that has an function operator overloaded for each type in your `boost::variant`. Remember to inherit properly from `boost::static_visitor`.
+* In each of these overloads write out the variable’s contents as well as some text such that it is clear from where it came
+* Try to compile your code before all overloads have been completed - What happens and why?
+***
