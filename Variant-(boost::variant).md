@@ -25,3 +25,5 @@ The output is:
 Hello, World!
 3.1415
 ```
+## Exercise 1.2: Fix the streamable issue
+To complete this exercise make your type streamable by implementing `std::ostream& operator <<(std::ostream&, const <your type>&)`. Now test the code `std::cout << v << std::endl;` that did not work before
