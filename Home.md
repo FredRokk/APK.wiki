@@ -10,4 +10,4 @@ In the following pages you'll be able to read about the exercises, that have bee
 <br />
 [Exercise 2: STL Algorithms](https://github.com/FredRokk/APK/wiki/STL-Algorithms)
 <br />
-[Boost Libraty](https://github.com/FredRokk/APK/wiki/Boost-Library)
+[Exercise 3: Boost Libraty](https://github.com/FredRokk/APK/wiki/Boost-Library)
