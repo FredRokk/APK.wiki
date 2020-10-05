@@ -11,3 +11,5 @@ In the following pages you'll be able to read about the exercises, that have bee
 [Exercise 2: STL Algorithms](https://github.com/FredRokk/APK/wiki/STL-Algorithms)
 <br />
 [Exercise 3: Boost Libraty](https://github.com/FredRokk/APK/wiki/Boost-Library)
+<br />
+[Exercise 4: Exceptions](https://github.com/FredRokk/APK/wiki/Exceptions)
