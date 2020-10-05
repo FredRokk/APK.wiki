@@ -3,4 +3,4 @@
   * [STL Algorithms](https://github.com/FredRokk/APK/wiki/STL-Algorithms)
   * [Boost Library](https://github.com/FredRokk/APK/wiki/Boost-Library)
     * [Variant (boost::variant)](https://github.com/FredRokk/APK/wiki/Variant-(boost::variant))
-  *[Exceptions](https://github.com/FredRokk/APK/wiki/Exceptions)
+  * [Exceptions](https://github.com/FredRokk/APK/wiki/Exceptions)
